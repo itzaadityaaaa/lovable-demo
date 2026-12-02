@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lovable Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen flex flex-col justify-between bg-cover bg-center font-sans text-gray-900" 
+      style="background-image: url('https://images.unsplash.com/photo-1557683316-973673baf926?auto=format&fit=crop&w=1920&q=80');">
+
+  <header class="flex items-center justify-between px-8 py-4 bg-white/80">
+    <div class="font-bold text-xl">🍦 Lovable</div>
+
+    <nav class="hidden md:flex gap-6 text-sm text-gray-700">
+      <a href="#">Solutions ▾</a>
+      <a href="#">Resources ▾</a>
+      <a href="#">Community</a>
+      <a href="#">Enterprise</a>
+      <a href="#">Pricing</a>
+      <a href="#">Security</a>
+    </nav>
+
+    <div class="flex gap-2 text-sm">
+      <button class="px-4 py-1.5 rounded-full bg-white border border-gray-300">Log in</button>
+      <button class="px-4 py-1.5 rounded-full bg-black text-white">Get started</button>
+    </div>
+  </header>
+
+  <main class="flex flex-col items-center text-center px-4 my-auto">
+    <h1 class="text-4xl md:text-5xl font-bold text-white mb-3">
+      Build something Lovable
+    </h1>
+    <p class="text-white/90 text-base mb-8">
+      Bring a new product, internal tool, or entire company to life.
+    </p>
+
+    <div class="w-full max-w-xl bg-white rounded-2xl p-4 shadow-lg text-left">
+      <input 
+        type="text" 
+        placeholder="Ask Lovable to create a dashboard to..." 
+        class="w-full outline-none text-gray-800 text-sm mb-6"
+      />
+      <div class="flex items-center justify-between text-sm text-gray-500">
+        <button class="w-7 h-7 rounded-full border border-gray-300 flex items-center justify-center">+</button>
+        <div class="flex items-center gap-3">
+          <span>Build ▾</span>
+          <button class="px-3 py-1 rounded-full bg-black text-white text-xs">↑</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="flex items-end justify-between p-6">
+    <div class="w-10 h-10 rounded-full bg-white/70"></div>
+
+  </footer>
+
+</body>
+</html>
